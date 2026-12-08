@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- icône mta3 électroménager : machine mta3 saboun -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#455A64"
+        android:fillType="evenOdd"
+        android:pathData="M4,2 H20 V22 H4 Z M6,4 H9 V6 H6 Z M16,4 H18 V6 H16 Z M12,8 A6,6 0 1,0 12,20 A6,6 0 1,0 12,8 Z M12,10 A4,4 0 1,1 12,18 A4,4 0 1,1 12,10 Z" />
+</vector>
