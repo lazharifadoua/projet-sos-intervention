@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOS Intervention</string>
+
+    <!-- 1) MainActivity : l'annuaire -->
+    <string name="titre_annuaire">SOS Intervention</string>
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
+    <string name="compteur">%1$d intervenant(s) affiché(s)</string>
+    <string name="desc_icone">Icône de la spécialité</string>
+
+    <!-- 2) DetailActivity : la fiche -->
+    <string name="titre_fiche">Fiche d\'intervention</string>
+    <string name="rang">Intervenant n°%1$d sur %2$d</string>
+    <string name="disponible">Disponible</string>
+    <string name="indisponible">Indisponible</string>
+    <string name="label_tarif">Tarif : %1$s</string>
+    <string name="label_telephone">Téléphone : %1$s</string>
+    <string name="label_email">Email : %1$s</string>
+    <string name="label_position">Position GPS : %1$s, %2$s</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_localiser">Localiser</string>
+    <string name="btn_devis">Demander un devis</string>
+    <string name="btn_retour">Retour</string>
+
+    <!-- 3) l'email mta3 devis : %1$s = esm l'expert, %2$s = spécialité, %3$s = signature -->
+    <string name="devis_objet">Demande de devis - %1$s</string>
+    <string name="devis_message">Bonjour %1$s,\n\nJe souhaite recevoir un devis pour une intervention dans votre spécialité : %2$s.\n\nCordialement,\n%3$s</string>
+
+    <!-- 4) l'esm w la9ab mta3 étudiant, lezem ykounou fi 5er l message -->
+    <string name="signature">Fadoua Lazhari</string>
+
+    <!-- 5) les messages mta3 Toast ki ma famma 7atta application -->
+    <string name="erreur_appel">Appel impossible : aucune application trouvée</string>
+    <string name="erreur_carte">Carte impossible : aucune application trouvée</string>
+    <string name="erreur_email">Devis impossible : aucune messagerie trouvée</string>
+</resources>

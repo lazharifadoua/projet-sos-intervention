@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- alwen l'application -->
+    <color name="bleu">#1565C0</color>
+    <color name="bleu_clair">#E3F2FD</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="texte">#212121</color>
+    <color name="texte_gris">#616161</color>
+
+    <!-- alwen l disponibilité -->
+    <color name="vert">#2E7D32</color>
+    <color name="rouge">#D32F2F</color>
+
+    <!-- loun l ligne mta3 expert mouch disponible w ghali (akther men 50 DT) -->
+    <color name="gris_clair">#E0E0E0</color>
+</resources>
