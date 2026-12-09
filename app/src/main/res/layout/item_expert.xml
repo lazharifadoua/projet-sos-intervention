@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- layout mta3 ligne wa7da fel ListView -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp">
+
+    <!-- 1) icône mta3 spécialité, 3al isar -->
+    <ImageView
+        android:id="@+id/imgIcone"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentStart="true"
+        android:contentDescription="@string/desc_icone" />
+
+    <!-- 2) pastille khadhra wala 7amra, 3al imin -->
+    <View
+        android:id="@+id/pastille"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="4dp" />
+
+    <!-- 3) tarif, 3al isar mta3 l pastille -->
+    <TextView
+        android:id="@+id/tvTarif"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="12dp"
+        android:layout_toStartOf="@id/pastille"
+        android:textColor="@color/texte"
+        android:textSize="16sp" />
+
+    <!-- 4) l'esm (en gras), bin l'icône w tarif -->
+    <TextView
+        android:id="@+id/tvNom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_toStartOf="@id/tvTarif"
+        android:layout_toEndOf="@id/imgIcone"
+        android:textColor="@color/texte"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- 5) spécialité, ta7t l'esm -->
+    <TextView
+        android:id="@+id/tvSpecialite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvNom"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgIcone"
+        android:textColor="@color/texte_gris"
+        android:textSize="14sp" />
+
+</RelativeLayout>
