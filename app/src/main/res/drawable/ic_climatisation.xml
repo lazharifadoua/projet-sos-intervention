@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- icône mta3 climatisation : climatiseur w hwe -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00ACC1"
+        android:fillType="evenOdd"
+        android:pathData="M2,4 H22 V13 H2 Z M5,9.5 H19 V11 H5 Z" />
+    <path
+        android:fillColor="#00ACC1"
+        android:fillType="evenOdd"
+        android:pathData="M6,15 H7.5 V20 H6 Z M11.25,15 H12.75 V22 H11.25 Z M16.5,15 H18 V20 H16.5 Z" />
+</vector>
