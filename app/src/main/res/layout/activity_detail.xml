@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bleu"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- 1) titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="@string/titre_fiche"
+        android:textColor="@color/blanc"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- 2) ScrollView : bech najmou nscrolliw ken l'écran sghir wala en paysage -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/blanc">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- 3) rang mta3 l'expert fel liste -->
+            <TextView
+                android:id="@+id/tvRang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/texte_gris"
+                android:textSize="16sp" />
+
+            <!-- 4) icône, esm w spécialité -->
+            <ImageView
+                android:id="@+id/imgDetailIcone"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_margin="16dp"
+                android:contentDescription="@string/desc_icone" />
+
+            <TextView
+                android:id="@+id/tvDetailNom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/texte"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDetailSpecialite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/texte_gris"
+                android:textSize="18sp" />
+
+            <!-- 5) disponible wala le : loun yetbaddel fel Java -->
+            <TextView
+                android:id="@+id/tvDetailDisponible"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- 6) ba9i l ma3loumet -->
+            <TextView
+                android:id="@+id/tvDetailTarif"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:textColor="@color/texte"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvDetailTelephone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:textColor="@color/texte"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvDetailEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:textColor="@color/texte"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvDetailPosition"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:padding="6dp"
+                android:textColor="@color/texte"
+                android:textSize="16sp" />
+
+            <!-- 7) les 3 boutons mta3 les intents implicites -->
+            <Button
+                android:id="@+id/btnAppeler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/bleu"
+                android:text="@string/btn_appeler"
+                android:textColor="@color/blanc" />
+
+            <Button
+                android:id="@+id/btnLocaliser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/bleu"
+                android:text="@string/btn_localiser"
+                android:textColor="@color/blanc" />
+
+            <Button
+                android:id="@+id/btnDevis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/bleu"
+                android:text="@string/btn_devis"
+                android:textColor="@color/blanc" />
+
+            <!-- 8) bouton bech narj3ou lel liste -->
+            <Button
+                android:id="@+id/btnRetour"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_retour" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
