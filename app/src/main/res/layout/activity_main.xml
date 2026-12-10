@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fitsSystemWindows : bech l contenu ma yetghattech bel les barres mta3 système -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bleu"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- 1) titre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="@string/titre_annuaire"
+        android:textColor="@color/blanc"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- 2) filtre mta3 disponibilité -->
+    <CheckBox
+        android:id="@+id/cbDisponibles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bleu_clair"
+        android:minHeight="48dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:text="@string/filtre_disponibles"
+        android:textColor="@color/texte"
+        android:textSize="16sp" />
+
+    <!-- 3) 9addech men expert dhaher fel liste -->
+    <TextView
+        android:id="@+id/tvCompteur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bleu_clair"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/texte_gris"
+        android:textSize="14sp" />
+
+    <!-- 4) liste : height = 0dp w weight = 1 bech te5ou l blasa elli b9at.
+         drawSelectorOnTop : bech l'effet mta3 l click yodhher fou9 loun l ligne -->
+    <ListView
+        android:id="@+id/listeExperts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/blanc"
+        android:drawSelectorOnTop="true" />
+
+</LinearLayout>
