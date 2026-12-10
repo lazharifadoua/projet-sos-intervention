@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- men Android 11 (API 30), resolveActivity() tnajem traja3 null 7atta ken l'application mawjouda.
+         bech te5dem lezem n9oulou lel système chnowa les intents elli bech nesta3mlouhom -->
+    <queries>
+        <!-- 1) téléphone -->
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+        <!-- 2) l carte -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+        <!-- 3) l'email -->
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_application"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SOSIntervention">
+
+        <!-- l'activité ethenya : t7ellha ken MainActivity, donc exported = false -->
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false" />
+
+        <!-- l'activité loula elli todhher ki n7ellou l'application -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
